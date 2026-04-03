@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "935777289505",
+    "project_id": "child-care-major-project",
+    "storage_bucket": "child-care-major-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:935777289505:android:6a86203d7d989f09432a60",
+        "android_client_info": {
+          "package_name": "com.example.kidroots"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "935777289505-5cu9eb61cusm4j4gbco1qtafbaulevlj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_cr01e6wl9DEZc1lI_EQElvaiZ9xtK3c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "935777289505-5cu9eb61cusm4j4gbco1qtafbaulevlj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
